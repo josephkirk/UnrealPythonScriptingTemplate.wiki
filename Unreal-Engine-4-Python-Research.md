@@ -1,0 +1,1 @@
+This wiki provide in-depth research on what python plugins can and can't do.
